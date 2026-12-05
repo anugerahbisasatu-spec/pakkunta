@@ -1,0 +1,57 @@
+[
+  {
+    "id": "k1",
+    "nama": "Pengajian Ahad Pagi: Pengenalan Thibbun Nabawi",
+    "tanggal": "2026-12-06",
+    "mulai": "06.30",
+    "selesai": "08.30 WIB",
+    "lokasi": "Tempat pengajian Ahad pagi, Klaten (alamat lengkap menyusul)",
+    "jenis": "Pengajian & Edukasi",
+    "deskripsi": "Kajian pengantar tentang kesehatan menurut tuntunan Rasulullah ﷺ. Terbuka untuk umum.",
+    "kuota": 0
+  },
+  {
+    "id": "k2",
+    "nama": "Bakti Sosial Bekam",
+    "tanggal": "2026-12-13",
+    "mulai": "08.00",
+    "selesai": "11.00 WIB",
+    "lokasi": "Tempat pengajian Ahad pagi, Klaten (alamat lengkap menyusul)",
+    "jenis": "Bekam",
+    "deskripsi": "Layanan bekam bersama oleh terapis yang berpengalaman. Datang dalam keadaan sehat, sudah sarapan, dan bawa informasi obat yang sedang dikonsumsi. Peserta dengan kondisi tertentu (misalnya hamil, gangguan pembekuan darah, atau memakai obat pengencer darah) wajib konsultasi dokter dulu.",
+    "kuota": 40
+  },
+  {
+    "id": "k3",
+    "nama": "Edukasi Herbal dan Makanan Sehat",
+    "tanggal": "2026-12-20",
+    "mulai": "07.00",
+    "selesai": "09.00 WIB",
+    "lokasi": "Tempat pengajian Ahad pagi, Klaten (alamat lengkap menyusul)",
+    "jenis": "Edukasi Herbal",
+    "deskripsi": "Mengenal bahan alami yang sering disebut dalam tuntunan Islam, cara memakainya dengan aman, dan batasannya.",
+    "kuota": 0
+  },
+  {
+    "id": "k4",
+    "nama": "Kajian Pola Hidup Sehat Islami",
+    "tanggal": "2026-12-27",
+    "mulai": "06.30",
+    "selesai": "08.30 WIB",
+    "lokasi": "Tempat pengajian Ahad pagi, Klaten (alamat lengkap menyusul)",
+    "jenis": "Pengajian & Edukasi",
+    "deskripsi": "Adab makan, istirahat, kebersihan, dan olahraga ringan menurut tuntunan Islam.",
+    "kuota": 0
+  },
+  {
+    "id": "k5",
+    "nama": "Bakti Sosial Bekam dan Cek Kesehatan Dasar",
+    "tanggal": "2027-01-03",
+    "mulai": "08.00",
+    "selesai": "11.00 WIB",
+    "lokasi": "Tempat pengajian Ahad pagi, Klaten (alamat lengkap menyusul)",
+    "jenis": "Bekam & Edukasi",
+    "deskripsi": "Bekam dan edukasi kesehatan bagi jamaah dan warga sekitar. Informasi tambahan akan diumumkan lewat WhatsApp.",
+    "kuota": 40
+  }
+]
