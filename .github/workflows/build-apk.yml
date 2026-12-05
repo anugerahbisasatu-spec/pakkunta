@@ -21,8 +21,16 @@ jobs:
           channel: stable
           cache: true
 
+      # Kerangka Android dibuat di folder sementara, lalu HANYA folder android/
+      # yang disalin. Dengan begitu lib/main.dart dan pubspec.yaml milik kita
+      # tidak tertimpa template bawaan Flutter.
       - name: Buat kerangka Android
-        run: flutter create --platforms=android --org id.sedekahsehat --project-name sedekah_sehat .
+        run: |
+          flutter create --platforms=android --org id.sedekahsehat --project-name sedekah_sehat /tmp/skeleton
+          cp -r /tmp/skeleton/android ./android
+
+      - name: Pastikan kode aplikasi masih milik kita
+        run: grep -q kNomorAdmin lib/main.dart
 
       - name: Atur nama aplikasi dan izin buka tautan
         run: |
